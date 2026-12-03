@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Картонка — блок «Первый экран и шапка»</title>
+<meta name="description" content="Производство всех типов коробок из картона для вашего бизнеса. Пробный образец, тираж от 100 штук, доставка по всей России.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/blocks.css">
+</head>
+<body>
+<section class="block hero" id="top" data-block="hero" aria-label="Первый экран">
+  <div class="hero__bg" aria-hidden="true">
+    <span class="blob blob--peach" style="left:-140px;top:40px;width:420px;height:520px"></span>
+    <span class="blob blob--peach" style="left:-60px;top:520px;width:300px;height:220px"></span>
+    <span class="blob blob--lilac" style="right:-120px;top:20px;width:520px;height:560px"></span>
+    <span class="blob blob--rose" style="right:-160px;top:380px;width:360px;height:300px"></span>
+    <span class="hero__shards"></span>
+  </div>
+  <div class="container">
+    <header class="header" data-block="header">
+      <a class="logo" href="#top" aria-label="Картонка, на главную">
+        <img class="logo__mark" src="../assets/icons/icon-logo.svg" alt="" width="30" height="30">
+        <span class="logo__text"><span class="logo__name">картонка</span><span class="logo__tag">производство упаковки</span></span>
+      </a>
+      <nav class="header__nav" aria-label="Разделы">
+        <a class="nav-link" href="#about">О нас</a>
+        <a class="nav-link" href="#cost">Стоимость</a>
+        <a class="nav-link" href="#delivery">Доставка</a>
+        <a class="nav-link" href="#reviews">Отзывы</a>
+      </nav>
+      <div class="header__contacts">
+        <p class="header__contact"><span class="icon i-pin header__ico"></span><span>г. Город,<br>ул. Примерная д.13</span></p>
+        <p class="header__contact"><span class="icon i-phone header__ico"></span><span><a href="tel:+79000000000">+7 (900) 000-00-00</a><small>Работаем с 10:00 до 18:00</small></span></p>
+      </div>
+      <a class="btn btn--xs header__btn" href="#contacts">Заказать звонок</a>
+    </header>
+
+    <div class="hero__body">
+      <p class="badge hero__badge"><span class="icon i-badge"></span>Доставляем по всей России</p>
+      <h1 class="h1 hero__title">Производство<br class="d m"> всех типов <span class="accent">коробок<br class="d"> из&nbsp;картона для</span></h1>
+      <p class="hero__pill-wrap">
+        <span class="icon i-spark hero__spark hero__spark--l" aria-hidden="true"></span>
+        <span class="pill hero__pill">вашего бизнеса</span>
+        <span class="icon i-spark hero__spark hero__spark--r" aria-hidden="true"></span>
+      </p>
+      <p class="hero__lead"><b>Оставьте заявку,</b> чтобы получить<br class="d"> оперативный расчёт стоимости</p>
+      <a class="btn hero__btn" href="#contacts">Получить расчёт</a>
+    </div>
+    <div class="hero__art">
+      <img class="hero__art-main" src="../assets/img/03_img_01.webp" width="545" height="551" alt="Лама в кепке рядом со стопкой брендированных картонных коробок">
+      <img class="hero__art-bolt float" src="../assets/img/03_img_02.webp" width="40" height="65" alt="">
+      <img class="hero__art-heart float float--slow" src="../assets/img/03_img_03.webp" width="117" height="98" alt="">
+    </div>
+  </div>
+</section>
+</body>
+</html>

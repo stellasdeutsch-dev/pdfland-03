@@ -1,0 +1,100 @@
+/* pdfland 03 — токены. Значения сняты с макета (ширина 1440). */
+:root {
+  /* Цвета */
+  --c-bg: #ffffff;
+  --c-text: #000000;
+  --c-text-2: #3a3a3a;
+  --c-muted: #a8aaaa;
+  --c-muted-warm: #bfa596;
+  --c-purple: #9b70dc;
+  --c-red: #fd5033;
+  --c-pink: #e02675;
+  --c-badge: #ef4f5a;
+  --c-check: #f2525c;
+  --c-orange: #ff5403;
+  --c-orange-edge: #d44100;
+  --c-orange-glow: rgba(255, 84, 3, .32);
+  --c-blue: #26a6e6;
+  --c-blue-edge: #1784bf;
+  --c-blue-glow: rgba(38, 166, 230, .34);
+  --c-peach: #fddfd0;
+  --c-peach-2: #fae0d2;
+  --c-card: #ffffff;
+  --c-icon-box: #f3f3f3;
+  --g-brand: linear-gradient(90deg, var(--c-red) 0%, var(--c-pink) 100%);
+  --g-card: linear-gradient(100deg, #fd5131 0%, #f03f4d 45%, #e54e8f 100%);
+
+  /* Шрифт */
+  --font: "Onest", "Helvetica Neue", Arial, sans-serif;
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --ls-display: -0.045em;
+  --ls-text: -0.02em;
+
+  /* Размеры текста (десктоп) */
+  --fs-h1: 52px;   --lh-h1: 58px;
+  --fs-h2: 42px;   --lh-h2: 45px;
+  --fs-h3: 40px;   --lh-h3: 45px;
+  --fs-lead: 21px; --lh-lead: 33px;
+  --fs-sub: 19px;  --lh-sub: 28px;
+  --fs-title: 18px;--lh-title: 24px;
+  --fs-list: 17px; --lh-list: 25px;
+  --fs-body: 16px; --lh-body: 21px;
+  --fs-small: 14px;--lh-small: 19px;
+  --fs-pill: 18px;
+  --fs-btn: 17px;
+  --fs-btn-s: 15px;
+  --fs-badge: 13px;
+  --fs-nav: 11px;
+  --fs-micro: 10px;
+
+  /* Отступы */
+  --sp-4: 4px; --sp-8: 8px; --sp-12: 12px; --sp-16: 16px; --sp-20: 20px;
+  --sp-24: 24px; --sp-32: 32px; --sp-40: 40px; --sp-48: 48px; --sp-64: 64px;
+  --sp-80: 80px; --sp-96: 96px; --sp-120: 120px;
+  --container: 1050px;
+  --gutter: 24px;
+
+  /* Радиусы */
+  --r-s: 8px;
+  --r-m: 12px;
+  --r-l: 16px;
+  --r-xl: 20px;
+  --r-pill: 999px;
+
+  /* Тени */
+  --sh-card: 0 10px 40px rgba(60, 30, 40, .08);
+  --sh-btn-orange: 0 6px 0 var(--c-orange-edge), 0 22px 40px -6px var(--c-orange-glow);
+  --sh-btn-blue: 0 6px 0 var(--c-blue-edge), 0 22px 40px -6px var(--c-blue-glow);
+  --sh-pill: 0 6px 20px rgba(224, 38, 117, .18);
+
+  /* Движение */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --dur: .25s;
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --fs-h1: 46px; --lh-h1: 52px;
+    --fs-h2: 38px; --lh-h2: 42px;
+    --fs-h3: 34px; --lh-h3: 40px;
+    --gutter: 40px;
+  }
+}
+@media (max-width: 600px) {
+  :root {
+    --fs-h1: 36px; --lh-h1: 39px;
+    --fs-h2: 28px; --lh-h2: 32px;
+    --fs-h3: 26px; --lh-h3: 30px;
+    --fs-lead: 16px; --lh-lead: 22px;
+    --fs-sub: 15px; --lh-sub: 21px;
+    --fs-title: 16px; --lh-title: 21px;
+    --fs-list: 15px; --lh-list: 21px;
+    --fs-body: 14px; --lh-body: 19px;
+    --fs-btn: 19px;
+    --gutter: 30px;
+  }
+}

@@ -1,0 +1,7 @@
+# Скриншоты Behance и картинки с оригиналом (бренд и работа дизайнера) остаются только локально
+source/
+check/03_ref_*
+check/03_blend.png
+check/03_diff.png
+check/03_390_compare.png
+.DS_Store
