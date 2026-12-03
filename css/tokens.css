@@ -12,11 +12,13 @@
   --c-badge: #ef4f5a;
   --c-check: #f2525c;
   --c-orange: #ff5403;
-  --c-orange-edge: #d44100;
-  --c-orange-glow: rgba(255, 84, 3, .32);
+  --c-orange-hi: #ff6c22;
+  --c-orange-edge: #c94300;
+  --c-orange-glow: rgba(255, 84, 3, .62);
   --c-blue: #26a6e6;
-  --c-blue-edge: #1784bf;
-  --c-blue-glow: rgba(38, 166, 230, .34);
+  --c-blue-hi: #47b2e9;
+  --c-blue-edge: #227ead;
+  --c-blue-glow: rgba(38, 166, 230, .7);
   --c-peach: #fddfd0;
   --c-peach-2: #fae0d2;
   --c-card: #ffffff;
@@ -45,7 +47,8 @@
   --fs-body: 16px; --lh-body: 21px;
   --fs-small: 14px;--lh-small: 19px;
   --fs-pill: 18px;
-  --fs-btn: 17px;
+  --fs-btn: 19px;
+  --fs-btn-m: 18px;
   --fs-btn-s: 15px;
   --fs-badge: 13px;
   --fs-nav: 11px;
@@ -67,8 +70,8 @@
 
   /* Тени */
   --sh-card: 0 10px 40px rgba(60, 30, 40, .08);
-  --sh-btn-orange: 0 6px 0 var(--c-orange-edge), 0 22px 40px -6px var(--c-orange-glow);
-  --sh-btn-blue: 0 6px 0 var(--c-blue-edge), 0 22px 40px -6px var(--c-blue-glow);
+  --sh-btn-orange: 0 4px 0 var(--c-orange-edge), 0 16px 30px -8px var(--c-orange-glow);
+  --sh-btn-blue: 0 4px 0 var(--c-blue-edge), 0 16px 30px -8px var(--c-blue-glow);
   --sh-pill: 0 6px 20px rgba(224, 38, 117, .18);
 
   /* Движение */
